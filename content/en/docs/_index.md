@@ -1,19 +1,12 @@
 ---
 title: Documentation
-linkTitle: Docs
+linkTitle: Документация
 menu: {main: {weight: 20}}
 weight: 20
 ---
 
-# MajorDoMo documentation
+Welcome to the MajorDoMo project documentation site.
 
-The English sections are not written yet. The complete documentation is currently available in Russian:
+Here you will find useful information to help you configure the system. This site is a work in progress, and you can help us improve it by submitting your changes through GitHub (links to the relevant actions are available on the right-hand side of the site).
 
-- [All documentation](/ru/docs/)
-- [Installation](/ru/docs/Installation/)
-- [Configuration](/ru/docs/Configuration/)
-- [Integration](/ru/docs/Integration/)
-- [Maintenance](/ru/docs/Maintenance/)
-
-Help is welcome: the documentation source is available in the
-[sergejey/majordomo-doc](https://github.com/sergejey/majordomo-doc) repository.
+Once again, welcome, and enjoy diving into the fascinating world of Smart Home!
